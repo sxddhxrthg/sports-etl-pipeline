@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-11-28T14:52:30.696382+00:00",
-  "elapsed": 0.147998,
+  "created_at": "2026-11-28T22:19:11.826618+00:00",
+  "elapsed": 0.088966,
   "encoding": "UTF-8",
-  "expires": "2026-11-28T15:52:30.696345+00:00",
+  "expires": "2026-11-28T23:19:11.826587+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
@@ -10,13 +10,13 @@
     "Content-Encoding": "gzip",
     "Content-Language": "en-US",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Sat, 28 Nov 2026 14:52:30 GMT",
+    "Date": "Sat, 28 Nov 2026 22:19:11 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Razik",
+    "X-Authenticated-Client": "Kervin18",
     "X-Cache-Status": "HIT",
-    "X-RequestCounter-Reset": "60",
+    "X-RequestCounter-Reset": "59",
     "x-request_counter-reset": "59",
     "x-requests-available-minute": "8"
   },
@@ -174,7 +174,7 @@
           "venue": "Villa Park",
           "lastUpdated": "2022-04-03T16:22:14Z"
         },
-        "playedMatches": 10,
+        "playedMatches": 11,
         "goals": 6,
         "assists": 1,
         "penalties": null
@@ -336,6 +336,37 @@
       },
       {
         "player": {
+          "id": 7839,
+          "name": "Dominic Calvert-Lewin",
+          "firstName": "Dominic",
+          "lastName": "Calvert-Lewin",
+          "dateOfBirth": "1997-03-16",
+          "nationality": "England",
+          "section": "Offence",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2026-07-15T09:25:44Z"
+        },
+        "team": {
+          "id": 341,
+          "name": "Leeds United FC",
+          "shortName": "Leeds United",
+          "tla": "LEE",
+          "crest": "https://crests.football-data.org/341.png",
+          "address": "Elland Road Leeds LS11 0ES",
+          "website": "http://www.leedsunited.com",
+          "founded": 1904,
+          "clubColors": "White / Blue",
+          "venue": "Elland Road",
+          "lastUpdated": "2022-02-10T19:27:14Z"
+        },
+        "playedMatches": 12,
+        "goals": 5,
+        "assists": 2,
+        "penalties": 1
+      },
+      {
+        "player": {
           "id": 101910,
           "name": "Keane Lewis-Potter",
           "firstName": "Keane",
@@ -398,34 +429,34 @@
       },
       {
         "player": {
-          "id": 7839,
-          "name": "Dominic Calvert-Lewin",
-          "firstName": "Dominic",
-          "lastName": "Calvert-Lewin",
-          "dateOfBirth": "1997-03-16",
-          "nationality": "England",
+          "id": 123286,
+          "name": "Kevin Schade",
+          "firstName": "Kevin",
+          "lastName": "Schade",
+          "dateOfBirth": "2001-11-27",
+          "nationality": "Germany",
           "section": "Offence",
           "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2026-07-15T09:25:44Z"
+          "shirtNumber": 16,
+          "lastUpdated": "2026-07-15T09:25:43Z"
         },
         "team": {
-          "id": 341,
-          "name": "Leeds United FC",
-          "shortName": "Leeds United",
-          "tla": "LEE",
-          "crest": "https://crests.football-data.org/341.png",
-          "address": "Elland Road Leeds LS11 0ES",
-          "website": "http://www.leedsunited.com",
-          "founded": 1904,
-          "clubColors": "White / Blue",
-          "venue": "Elland Road",
-          "lastUpdated": "2022-02-10T19:27:14Z"
+          "id": 402,
+          "name": "Brentford FC",
+          "shortName": "Brentford",
+          "tla": "BRE",
+          "crest": "https://crests.football-data.org/402.png",
+          "address": "Braemar Road Brentford TW8 0NT",
+          "website": "http://www.brentfordfc.co.uk",
+          "founded": 1889,
+          "clubColors": "Red / White / Black",
+          "venue": "Griffin Park",
+          "lastUpdated": "2022-04-03T16:24:00Z"
         },
         "playedMatches": 12,
         "goals": 4,
-        "assists": 2,
-        "penalties": 1
+        "assists": null,
+        "penalties": null
       },
       {
         "player": {
@@ -638,37 +669,6 @@
           "clubColors": "Red / White",
           "venue": "Emirates Stadium",
           "lastUpdated": "2022-02-10T19:48:56Z"
-        },
-        "playedMatches": 11,
-        "goals": 3,
-        "assists": 1,
-        "penalties": null
-      },
-      {
-        "player": {
-          "id": 140194,
-          "name": "Kiernan Dewsbury Hall",
-          "firstName": "Kiernan",
-          "lastName": "Dewsbury-Hall",
-          "dateOfBirth": "1998-09-06",
-          "nationality": "England",
-          "section": "Midfield",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2026-07-15T09:25:44Z"
-        },
-        "team": {
-          "id": 62,
-          "name": "Everton FC",
-          "shortName": "Everton",
-          "tla": "EVE",
-          "crest": "https://crests.football-data.org/62.png",
-          "address": "Goodison Park Liverpool L4 4EL",
-          "website": "http://www.evertonfc.com",
-          "founded": 1878,
-          "clubColors": "Blue / White",
-          "venue": "Goodison Park",
-          "lastUpdated": "2022-02-10T19:47:42Z"
         },
         "playedMatches": 11,
         "goals": 3,
