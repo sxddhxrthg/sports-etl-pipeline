@@ -1,20 +1,20 @@
 {
-  "created_at": "2026-12-06T09:44:14.342000+00:00",
-  "elapsed": 0.155725,
+  "created_at": "2026-12-06T18:25:45.958527+00:00",
+  "elapsed": 0.089054,
   "encoding": "UTF-8",
-  "expires": "2026-12-06T10:44:14.341970+00:00",
+  "expires": "2026-12-06T19:25:45.958498+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
     "Connection": "keep-alive",
     "Content-Encoding": "gzip",
-    "Content-Language": "en-US",
+    "Content-Language": "und",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Sun, 06 Dec 2026 09:44:14 GMT",
+    "Date": "Sun, 06 Dec 2026 18:25:45 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Amidou Doumbia",
+    "X-Authenticated-Client": "digitalsepa",
     "X-Cache-Status": "HIT",
     "X-RequestCounter-Reset": "60",
     "x-request_counter-reset": "59",
@@ -88,6 +88,37 @@
       },
       {
         "player": {
+          "id": 171995,
+          "name": "Thierno Barry",
+          "firstName": "Thierno",
+          "lastName": "Barry",
+          "dateOfBirth": "2000-01-12",
+          "nationality": "France",
+          "section": "Offence",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2026-07-15T09:25:44Z"
+        },
+        "team": {
+          "id": 62,
+          "name": "Everton FC",
+          "shortName": "Everton",
+          "tla": "EVE",
+          "crest": "https://crests.football-data.org/62.png",
+          "address": "Goodison Park Liverpool L4 4EL",
+          "website": "http://www.evertonfc.com",
+          "founded": 1878,
+          "clubColors": "Blue / White",
+          "venue": "Goodison Park",
+          "lastUpdated": "2022-02-10T19:47:42Z"
+        },
+        "playedMatches": 14,
+        "goals": 7,
+        "assists": 2,
+        "penalties": null
+      },
+      {
+        "player": {
           "id": 6486,
           "name": "Alexander Isak",
           "firstName": "Alexander",
@@ -150,37 +181,6 @@
       },
       {
         "player": {
-          "id": 171995,
-          "name": "Thierno Barry",
-          "firstName": "Thierno",
-          "lastName": "Barry",
-          "dateOfBirth": "2000-01-12",
-          "nationality": "France",
-          "section": "Offence",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2026-07-15T09:25:44Z"
-        },
-        "team": {
-          "id": 62,
-          "name": "Everton FC",
-          "shortName": "Everton",
-          "tla": "EVE",
-          "crest": "https://crests.football-data.org/62.png",
-          "address": "Goodison Park Liverpool L4 4EL",
-          "website": "http://www.evertonfc.com",
-          "founded": 1878,
-          "clubColors": "Blue / White",
-          "venue": "Goodison Park",
-          "lastUpdated": "2022-02-10T19:47:42Z"
-        },
-        "playedMatches": 13,
-        "goals": 6,
-        "assists": 2,
-        "penalties": null
-      },
-      {
-        "player": {
           "id": 6396,
           "name": "Marcus Tavernier",
           "firstName": "Marcus",
@@ -236,7 +236,7 @@
           "venue": "St. James' Park",
           "lastUpdated": "2022-09-28T18:51:07Z"
         },
-        "playedMatches": 13,
+        "playedMatches": 14,
         "goals": 6,
         "assists": 2,
         "penalties": 1
@@ -484,7 +484,38 @@
           "venue": "Emirates Stadium",
           "lastUpdated": "2022-02-10T19:48:56Z"
         },
-        "playedMatches": 13,
+        "playedMatches": 14,
+        "goals": 4,
+        "assists": 1,
+        "penalties": null
+      },
+      {
+        "player": {
+          "id": 140194,
+          "name": "Kiernan Dewsbury Hall",
+          "firstName": "Kiernan",
+          "lastName": "Dewsbury-Hall",
+          "dateOfBirth": "1998-09-06",
+          "nationality": "England",
+          "section": "Midfield",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2026-07-15T09:25:44Z"
+        },
+        "team": {
+          "id": 62,
+          "name": "Everton FC",
+          "shortName": "Everton",
+          "tla": "EVE",
+          "crest": "https://crests.football-data.org/62.png",
+          "address": "Goodison Park Liverpool L4 4EL",
+          "website": "http://www.evertonfc.com",
+          "founded": 1878,
+          "clubColors": "Blue / White",
+          "venue": "Goodison Park",
+          "lastUpdated": "2022-02-10T19:47:42Z"
+        },
+        "playedMatches": 14,
         "goals": 4,
         "assists": 1,
         "penalties": null
@@ -642,37 +673,6 @@
         "playedMatches": 13,
         "goals": 4,
         "assists": null,
-        "penalties": null
-      },
-      {
-        "player": {
-          "id": 213072,
-          "name": "Mohamed Belloumi",
-          "firstName": "Mohamed",
-          "lastName": "Belloumi",
-          "dateOfBirth": "2002-06-01",
-          "nationality": "Algeria",
-          "section": "Offence",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2026-07-15T09:25:44Z"
-        },
-        "team": {
-          "id": 322,
-          "name": "Hull City AFC",
-          "shortName": "Hull City",
-          "tla": "HUL",
-          "crest": "https://crests.football-data.org/322.png",
-          "address": "Walton Street Hull HU3 6HU",
-          "website": "http://www.hullcitytigers.com",
-          "founded": 1904,
-          "clubColors": "Orange / Black",
-          "venue": "Kingston Communications Stadium",
-          "lastUpdated": "2022-02-22T14:19:00Z"
-        },
-        "playedMatches": 13,
-        "goals": 4,
-        "assists": 3,
         "penalties": null
       }
     ]
