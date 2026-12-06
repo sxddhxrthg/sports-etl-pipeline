@@ -1,22 +1,22 @@
 {
-  "created_at": "2026-12-05T19:44:24.693802+00:00",
-  "elapsed": 0.115032,
+  "created_at": "2026-12-06T01:23:31.367835+00:00",
+  "elapsed": 0.126719,
   "encoding": "UTF-8",
-  "expires": "2026-12-05T20:44:24.693773+00:00",
+  "expires": "2026-12-06T02:23:31.367805+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
     "Connection": "keep-alive",
     "Content-Encoding": "gzip",
-    "Content-Language": "en-US",
+    "Content-Language": "de-DE",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Sat, 05 Dec 2026 19:44:24 GMT",
+    "Date": "Sun, 06 Dec 2026 01:23:31 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Matt",
+    "X-Authenticated-Client": "Muzammilkhan Pathan",
     "X-Cache-Status": "HIT",
-    "X-RequestCounter-Reset": "40",
+    "X-RequestCounter-Reset": "59",
     "x-request_counter-reset": "59",
     "x-requests-available-minute": "8"
   },
@@ -82,9 +82,9 @@
           "lastUpdated": "2022-02-10T19:48:37Z"
         },
         "playedMatches": 14,
-        "goals": 11,
+        "goals": 12,
         "assists": null,
-        "penalties": null
+        "penalties": 1
       },
       {
         "player": {

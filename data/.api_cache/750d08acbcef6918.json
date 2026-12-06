@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-05T19:44:24.572858+00:00",
-  "elapsed": 0.372388,
+  "created_at": "2026-12-06T01:23:31.235026+00:00",
+  "elapsed": 0.466025,
   "encoding": "UTF-8",
-  "expires": "2026-12-05T20:44:24.572825+00:00",
+  "expires": "2026-12-06T02:23:31.234989+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
@@ -10,13 +10,13 @@
     "Content-Encoding": "gzip",
     "Content-Language": "en-US",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Sat, 05 Dec 2026 19:44:24 GMT",
+    "Date": "Sun, 06 Dec 2026 01:23:31 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Lewis",
-    "X-Cache-Status": "HIT",
-    "X-RequestCounter-Reset": "58",
+    "X-Authenticated-Client": "Siddharth",
+    "X-Cache-Status": "EXPIRED",
+    "X-RequestCounter-Reset": "60",
     "x-request_counter-reset": "59",
     "x-requests-available-minute": "9"
   },
@@ -92,14 +92,14 @@
               "tla": "MCI",
               "crest": "https://crests.football-data.org/65.png"
             },
-            "playedGames": 13,
+            "playedGames": 14,
             "form": null,
             "won": 8,
-            "draw": 2,
+            "draw": 3,
             "lost": 3,
-            "points": 26,
-            "goalsFor": 26,
-            "goalsAgainst": 16,
+            "points": 27,
+            "goalsFor": 27,
+            "goalsAgainst": 17,
             "goalDifference": 10
           },
           {
@@ -162,6 +162,25 @@
           {
             "position": 6,
             "team": {
+              "id": 402,
+              "name": "Brentford FC",
+              "shortName": "Brentford",
+              "tla": "BRE",
+              "crest": "https://crests.football-data.org/402.png"
+            },
+            "playedGames": 14,
+            "form": null,
+            "won": 5,
+            "draw": 7,
+            "lost": 2,
+            "points": 22,
+            "goalsFor": 26,
+            "goalsAgainst": 13,
+            "goalDifference": 13
+          },
+          {
+            "position": 7,
+            "team": {
               "id": 61,
               "name": "Chelsea FC",
               "shortName": "Chelsea",
@@ -179,7 +198,7 @@
             "goalDifference": 3
           },
           {
-            "position": 7,
+            "position": 8,
             "team": {
               "id": 1044,
               "name": "AFC Bournemouth",
@@ -196,25 +215,6 @@
             "goalsFor": 20,
             "goalsAgainst": 17,
             "goalDifference": 3
-          },
-          {
-            "position": 8,
-            "team": {
-              "id": 402,
-              "name": "Brentford FC",
-              "shortName": "Brentford",
-              "tla": "BRE",
-              "crest": "https://crests.football-data.org/402.png"
-            },
-            "playedGames": 13,
-            "form": null,
-            "won": 5,
-            "draw": 6,
-            "lost": 2,
-            "points": 21,
-            "goalsFor": 25,
-            "goalsAgainst": 12,
-            "goalDifference": 13
           },
           {
             "position": 9,
