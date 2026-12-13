@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-12T09:01:28.478327+00:00",
-  "elapsed": 0.092081,
+  "created_at": "2026-12-13T01:43:20.357084+00:00",
+  "elapsed": 0.089067,
   "encoding": "UTF-8",
-  "expires": "2026-12-12T10:01:28.478316+00:00",
+  "expires": "2026-12-13T02:43:20.357054+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
@@ -10,11 +10,11 @@
     "Content-Encoding": "gzip",
     "Content-Language": "und",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Sat, 12 Dec 2026 09:01:28 GMT",
+    "Date": "Sun, 13 Dec 2026 01:43:20 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Somnath Patra",
+    "X-Authenticated-Client": "Valkoinen Suomi",
     "X-Cache-Status": "HIT",
     "X-RequestCounter-Reset": "60",
     "x-request_counter-reset": "59",
@@ -81,8 +81,8 @@
           "venue": "Etihad Stadium",
           "lastUpdated": "2022-02-10T19:48:37Z"
         },
-        "playedMatches": 14,
-        "goals": 12,
+        "playedMatches": 15,
+        "goals": 13,
         "assists": null,
         "penalties": 1
       },
@@ -143,7 +143,7 @@
           "venue": "Anfield",
           "lastUpdated": "2022-02-10T19:30:22Z"
         },
-        "playedMatches": 13,
+        "playedMatches": 14,
         "goals": 7,
         "assists": null,
         "penalties": null
@@ -174,7 +174,7 @@
           "venue": "Elland Road",
           "lastUpdated": "2022-02-10T19:27:14Z"
         },
-        "playedMatches": 14,
+        "playedMatches": 15,
         "goals": 7,
         "assists": 2,
         "penalties": 1
@@ -212,6 +212,37 @@
       },
       {
         "player": {
+          "id": 82140,
+          "name": "Morgan Rogers",
+          "firstName": "Morgan",
+          "lastName": "Rogers",
+          "dateOfBirth": "2002-07-26",
+          "nationality": "England",
+          "section": "Midfield",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2026-06-01T11:16:29Z"
+        },
+        "team": {
+          "id": 61,
+          "name": "Chelsea FC",
+          "shortName": "Chelsea",
+          "tla": "CHE",
+          "crest": "https://crests.football-data.org/61.png",
+          "address": "Fulham Road London SW6 1HS",
+          "website": "http://www.chelseafc.com",
+          "founded": 1905,
+          "clubColors": "Royal Blue / White",
+          "venue": "Stamford Bridge",
+          "lastUpdated": "2022-02-10T19:24:40Z"
+        },
+        "playedMatches": 15,
+        "goals": 6,
+        "assists": 2,
+        "penalties": null
+      },
+      {
+        "player": {
           "id": 8076,
           "name": "Harvey Barnes",
           "firstName": "Harvey",
@@ -236,7 +267,7 @@
           "venue": "St. James' Park",
           "lastUpdated": "2022-09-28T18:51:07Z"
         },
-        "playedMatches": 14,
+        "playedMatches": 15,
         "goals": 6,
         "assists": 2,
         "penalties": 1
@@ -336,6 +367,37 @@
       },
       {
         "player": {
+          "id": 101910,
+          "name": "Keane Lewis-Potter",
+          "firstName": "Keane",
+          "lastName": "Lewis-Potter",
+          "dateOfBirth": "2001-02-22",
+          "nationality": "England",
+          "section": "Defence",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2026-10-12T12:45:26Z"
+        },
+        "team": {
+          "id": 402,
+          "name": "Brentford FC",
+          "shortName": "Brentford",
+          "tla": "BRE",
+          "crest": "https://crests.football-data.org/402.png",
+          "address": "Braemar Road Brentford TW8 0NT",
+          "website": "http://www.brentfordfc.co.uk",
+          "founded": 1889,
+          "clubColors": "Red / White / Black",
+          "venue": "Griffin Park",
+          "lastUpdated": "2022-04-03T16:24:00Z"
+        },
+        "playedMatches": 15,
+        "goals": 5,
+        "assists": 1,
+        "penalties": null
+      },
+      {
+        "player": {
           "id": 103125,
           "name": "Jo\u00e3o Pedro",
           "firstName": "",
@@ -367,37 +429,6 @@
       },
       {
         "player": {
-          "id": 82140,
-          "name": "Morgan Rogers",
-          "firstName": "Morgan",
-          "lastName": "Rogers",
-          "dateOfBirth": "2002-07-26",
-          "nationality": "England",
-          "section": "Midfield",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2026-06-01T11:16:29Z"
-        },
-        "team": {
-          "id": 61,
-          "name": "Chelsea FC",
-          "shortName": "Chelsea",
-          "tla": "CHE",
-          "crest": "https://crests.football-data.org/61.png",
-          "address": "Fulham Road London SW6 1HS",
-          "website": "http://www.chelseafc.com",
-          "founded": 1905,
-          "clubColors": "Royal Blue / White",
-          "venue": "Stamford Bridge",
-          "lastUpdated": "2022-02-10T19:24:40Z"
-        },
-        "playedMatches": 14,
-        "goals": 5,
-        "assists": 2,
-        "penalties": null
-      },
-      {
-        "player": {
           "id": 133242,
           "name": "Rayan Cherki",
           "firstName": "Rayan",
@@ -422,7 +453,7 @@
           "venue": "Etihad Stadium",
           "lastUpdated": "2022-02-10T19:48:37Z"
         },
-        "playedMatches": 13,
+        "playedMatches": 14,
         "goals": 5,
         "assists": 2,
         "penalties": null
@@ -522,34 +553,34 @@
       },
       {
         "player": {
-          "id": 101910,
-          "name": "Keane Lewis-Potter",
-          "firstName": "Keane",
-          "lastName": "Lewis-Potter",
-          "dateOfBirth": "2001-02-22",
+          "id": 144892,
+          "name": "Cole Palmer",
+          "firstName": "Cole",
+          "lastName": "Palmer",
+          "dateOfBirth": "2002-05-06",
           "nationality": "England",
-          "section": "Defence",
+          "section": "Midfield",
           "position": null,
           "shirtNumber": null,
-          "lastUpdated": "2026-10-12T12:45:26Z"
+          "lastUpdated": "2026-07-15T09:25:42Z"
         },
         "team": {
-          "id": 402,
-          "name": "Brentford FC",
-          "shortName": "Brentford",
-          "tla": "BRE",
-          "crest": "https://crests.football-data.org/402.png",
-          "address": "Braemar Road Brentford TW8 0NT",
-          "website": "http://www.brentfordfc.co.uk",
-          "founded": 1889,
-          "clubColors": "Red / White / Black",
-          "venue": "Griffin Park",
-          "lastUpdated": "2022-04-03T16:24:00Z"
+          "id": 61,
+          "name": "Chelsea FC",
+          "shortName": "Chelsea",
+          "tla": "CHE",
+          "crest": "https://crests.football-data.org/61.png",
+          "address": "Fulham Road London SW6 1HS",
+          "website": "http://www.chelseafc.com",
+          "founded": 1905,
+          "clubColors": "Royal Blue / White",
+          "venue": "Stamford Bridge",
+          "lastUpdated": "2022-02-10T19:24:40Z"
         },
-        "playedMatches": 14,
+        "playedMatches": 15,
         "goals": 4,
-        "assists": 1,
-        "penalties": null
+        "assists": 3,
+        "penalties": 1
       },
       {
         "player": {
@@ -608,7 +639,7 @@
           "venue": "Griffin Park",
           "lastUpdated": "2022-04-03T16:24:00Z"
         },
-        "playedMatches": 14,
+        "playedMatches": 15,
         "goals": 4,
         "assists": null,
         "penalties": null
@@ -642,37 +673,6 @@
         "playedMatches": 14,
         "goals": 4,
         "assists": 1,
-        "penalties": null
-      },
-      {
-        "player": {
-          "id": 260718,
-          "name": "Alysson",
-          "firstName": "",
-          "lastName": "Alysson Edward",
-          "dateOfBirth": "2006-05-05",
-          "nationality": "Brazil",
-          "section": "Offence",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2024-08-13T09:42:20Z"
-        },
-        "team": {
-          "id": 58,
-          "name": "Aston Villa FC",
-          "shortName": "Aston Villa",
-          "tla": "AVL",
-          "crest": "https://crests.football-data.org/58.png",
-          "address": "Villa Park Birmingham B6 6HE",
-          "website": "http://www.avfc.co.uk",
-          "founded": 1872,
-          "clubColors": "Claret / Sky Blue",
-          "venue": "Villa Park",
-          "lastUpdated": "2022-04-03T16:22:14Z"
-        },
-        "playedMatches": 13,
-        "goals": 4,
-        "assists": null,
         "penalties": null
       }
     ]
