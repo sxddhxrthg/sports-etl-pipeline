@@ -1,20 +1,20 @@
 {
-  "created_at": "2026-12-19T13:45:24.584403+00:00",
-  "elapsed": 0.1221,
+  "created_at": "2026-12-19T18:00:16.103519+00:00",
+  "elapsed": 6.794062,
   "encoding": "UTF-8",
-  "expires": "2026-12-19T14:45:24.584370+00:00",
+  "expires": "2026-12-19T19:00:16.103489+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
     "Connection": "keep-alive",
     "Content-Encoding": "gzip",
-    "Content-Language": "en-US",
+    "Content-Language": "und",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Sat, 19 Dec 2026 13:45:24 GMT",
+    "Date": "Sat, 19 Dec 2026 18:00:16 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "jordan hernandez",
+    "X-Authenticated-Client": "Philip",
     "X-Cache-Status": "HIT",
     "X-RequestCounter-Reset": "60",
     "x-request_counter-reset": "59",
@@ -81,9 +81,40 @@
           "venue": "Etihad Stadium",
           "lastUpdated": "2022-02-10T19:48:37Z"
         },
-        "playedMatches": 15,
-        "goals": 13,
+        "playedMatches": 16,
+        "goals": 15,
         "assists": null,
+        "penalties": 1
+      },
+      {
+        "player": {
+          "id": 7839,
+          "name": "Dominic Calvert-Lewin",
+          "firstName": "Dominic",
+          "lastName": "Calvert-Lewin",
+          "dateOfBirth": "1997-03-16",
+          "nationality": "England",
+          "section": "Offence",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2026-07-15T09:25:44Z"
+        },
+        "team": {
+          "id": 341,
+          "name": "Leeds United FC",
+          "shortName": "Leeds United",
+          "tla": "LEE",
+          "crest": "https://crests.football-data.org/341.png",
+          "address": "Elland Road Leeds LS11 0ES",
+          "website": "http://www.leedsunited.com",
+          "founded": 1904,
+          "clubColors": "White / Blue",
+          "venue": "Elland Road",
+          "lastUpdated": "2022-02-10T19:27:14Z"
+        },
+        "playedMatches": 16,
+        "goals": 9,
+        "assists": 2,
         "penalties": 1
       },
       {
@@ -205,41 +236,10 @@
           "venue": "Anfield",
           "lastUpdated": "2022-02-10T19:30:22Z"
         },
-        "playedMatches": 14,
+        "playedMatches": 15,
         "goals": 7,
         "assists": null,
         "penalties": null
-      },
-      {
-        "player": {
-          "id": 7839,
-          "name": "Dominic Calvert-Lewin",
-          "firstName": "Dominic",
-          "lastName": "Calvert-Lewin",
-          "dateOfBirth": "1997-03-16",
-          "nationality": "England",
-          "section": "Offence",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2026-07-15T09:25:44Z"
-        },
-        "team": {
-          "id": 341,
-          "name": "Leeds United FC",
-          "shortName": "Leeds United",
-          "tla": "LEE",
-          "crest": "https://crests.football-data.org/341.png",
-          "address": "Elland Road Leeds LS11 0ES",
-          "website": "http://www.leedsunited.com",
-          "founded": 1904,
-          "clubColors": "White / Blue",
-          "venue": "Elland Road",
-          "lastUpdated": "2022-02-10T19:27:14Z"
-        },
-        "playedMatches": 15,
-        "goals": 7,
-        "assists": 2,
-        "penalties": 1
       },
       {
         "player": {
@@ -298,7 +298,7 @@
           "venue": "Vitality Stadium",
           "lastUpdated": "2024-08-29T08:54:34Z"
         },
-        "playedMatches": 15,
+        "playedMatches": 16,
         "goals": 6,
         "assists": 1,
         "penalties": null
@@ -391,7 +391,7 @@
           "venue": "Vitality Stadium",
           "lastUpdated": "2024-08-29T08:54:34Z"
         },
-        "playedMatches": 15,
+        "playedMatches": 16,
         "goals": 6,
         "assists": 5,
         "penalties": null
@@ -546,7 +546,7 @@
           "venue": "Etihad Stadium",
           "lastUpdated": "2022-02-10T19:48:37Z"
         },
-        "playedMatches": 14,
+        "playedMatches": 15,
         "goals": 5,
         "assists": 2,
         "penalties": null
