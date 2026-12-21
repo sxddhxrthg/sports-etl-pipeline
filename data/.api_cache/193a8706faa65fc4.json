@@ -1,22 +1,22 @@
 {
-  "created_at": "2026-12-21T11:26:10.984030+00:00",
-  "elapsed": 6.074591,
+  "created_at": "2026-12-21T20:40:12.130376+00:00",
+  "elapsed": 0.14033,
   "encoding": "UTF-8",
-  "expires": "2026-12-21T12:26:10.983999+00:00",
+  "expires": "2026-12-21T21:40:12.130344+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
     "Connection": "keep-alive",
     "Content-Encoding": "gzip",
-    "Content-Language": "en-US",
+    "Content-Language": "und",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Mon, 21 Dec 2026 11:26:10 GMT",
+    "Date": "Mon, 21 Dec 2026 20:40:12 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Siddharth",
-    "X-Cache-Status": "MISS",
-    "X-RequestCounter-Reset": "60",
+    "X-Authenticated-Client": "Techlumen",
+    "X-Cache-Status": "HIT",
+    "X-RequestCounter-Reset": "17",
     "x-request_counter-reset": "59",
     "x-requests-available-minute": "8"
   },
@@ -143,7 +143,7 @@
           "venue": "Villa Park",
           "lastUpdated": "2022-04-03T16:22:14Z"
         },
-        "playedMatches": 14,
+        "playedMatches": 15,
         "goals": 9,
         "assists": 1,
         "penalties": null
@@ -178,6 +178,37 @@
         "goals": 8,
         "assists": 3,
         "penalties": 1
+      },
+      {
+        "player": {
+          "id": 260718,
+          "name": "Alysson",
+          "firstName": "",
+          "lastName": "Alysson Edward",
+          "dateOfBirth": "2006-05-05",
+          "nationality": "Brazil",
+          "section": "Offence",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2024-08-13T09:42:20Z"
+        },
+        "team": {
+          "id": 58,
+          "name": "Aston Villa FC",
+          "shortName": "Aston Villa",
+          "tla": "AVL",
+          "crest": "https://crests.football-data.org/58.png",
+          "address": "Villa Park Birmingham B6 6HE",
+          "website": "http://www.avfc.co.uk",
+          "founded": 1872,
+          "clubColors": "Claret / Sky Blue",
+          "venue": "Villa Park",
+          "lastUpdated": "2022-04-03T16:22:14Z"
+        },
+        "playedMatches": 15,
+        "goals": 8,
+        "assists": null,
+        "penalties": null
       },
       {
         "player": {
@@ -391,7 +422,7 @@
           "venue": "Stamford Bridge",
           "lastUpdated": "2022-02-10T19:24:40Z"
         },
-        "playedMatches": 15,
+        "playedMatches": 16,
         "goals": 6,
         "assists": 2,
         "penalties": null
@@ -426,37 +457,6 @@
         "goals": 6,
         "assists": 4,
         "penalties": 2
-      },
-      {
-        "player": {
-          "id": 260718,
-          "name": "Alysson",
-          "firstName": "",
-          "lastName": "Alysson Edward",
-          "dateOfBirth": "2006-05-05",
-          "nationality": "Brazil",
-          "section": "Offence",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2024-08-13T09:42:20Z"
-        },
-        "team": {
-          "id": 58,
-          "name": "Aston Villa FC",
-          "shortName": "Aston Villa",
-          "tla": "AVL",
-          "crest": "https://crests.football-data.org/58.png",
-          "address": "Villa Park Birmingham B6 6HE",
-          "website": "http://www.avfc.co.uk",
-          "founded": 1872,
-          "clubColors": "Claret / Sky Blue",
-          "venue": "Villa Park",
-          "lastUpdated": "2022-04-03T16:22:14Z"
-        },
-        "playedMatches": 14,
-        "goals": 6,
-        "assists": null,
-        "penalties": null
       },
       {
         "player": {
@@ -577,7 +577,7 @@
           "venue": "Stamford Bridge",
           "lastUpdated": "2022-02-10T19:24:40Z"
         },
-        "playedMatches": 6,
+        "playedMatches": 7,
         "goals": 5,
         "assists": 3,
         "penalties": null
