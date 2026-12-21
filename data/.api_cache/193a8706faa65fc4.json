@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-21T03:29:41.830744+00:00",
-  "elapsed": 2.90806,
+  "created_at": "2026-12-21T11:26:10.984030+00:00",
+  "elapsed": 6.074591,
   "encoding": "UTF-8",
-  "expires": "2026-12-21T04:29:41.830715+00:00",
+  "expires": "2026-12-21T12:26:10.983999+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
@@ -10,7 +10,7 @@
     "Content-Encoding": "gzip",
     "Content-Language": "en-US",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Mon, 21 Dec 2026 03:29:41 GMT",
+    "Date": "Mon, 21 Dec 2026 11:26:10 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
