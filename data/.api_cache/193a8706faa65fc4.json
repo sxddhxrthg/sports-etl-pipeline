@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-21T20:40:12.130376+00:00",
-  "elapsed": 0.14033,
+  "created_at": "2026-12-22T02:58:06.844949+00:00",
+  "elapsed": 0.114224,
   "encoding": "UTF-8",
-  "expires": "2026-12-21T21:40:12.130344+00:00",
+  "expires": "2026-12-22T03:58:06.844920+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
@@ -10,13 +10,13 @@
     "Content-Encoding": "gzip",
     "Content-Language": "und",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Mon, 21 Dec 2026 20:40:12 GMT",
+    "Date": "Tue, 22 Dec 2026 02:58:06 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Techlumen",
+    "X-Authenticated-Client": "Sonny",
     "X-Cache-Status": "HIT",
-    "X-RequestCounter-Reset": "17",
+    "X-RequestCounter-Reset": "60",
     "x-request_counter-reset": "59",
     "x-requests-available-minute": "8"
   },
