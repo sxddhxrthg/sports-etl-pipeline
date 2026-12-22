@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-22T10:56:42.763263+00:00",
-  "elapsed": 0.094085,
+  "created_at": "2026-12-22T18:36:05.817977+00:00",
+  "elapsed": 0.124287,
   "encoding": "UTF-8",
-  "expires": "2026-12-22T11:56:42.763234+00:00",
+  "expires": "2026-12-22T19:36:05.817945+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
@@ -10,13 +10,13 @@
     "Content-Encoding": "gzip",
     "Content-Language": "und",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Tue, 22 Dec 2026 10:56:42 GMT",
+    "Date": "Tue, 22 Dec 2026 18:36:05 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "daniel andrews",
+    "X-Authenticated-Client": "Techlumen",
     "X-Cache-Status": "HIT",
-    "X-RequestCounter-Reset": "60",
+    "X-RequestCounter-Reset": "18",
     "x-request_counter-reset": "59",
     "x-requests-available-minute": "8"
   },
