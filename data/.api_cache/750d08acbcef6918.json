@@ -1,22 +1,22 @@
 {
-  "created_at": "2026-12-27T17:40:52.565601+00:00",
-  "elapsed": 0.616848,
+  "created_at": "2026-12-27T21:46:04.841250+00:00",
+  "elapsed": 0.680369,
   "encoding": "UTF-8",
-  "expires": "2026-12-27T18:40:52.565570+00:00",
+  "expires": "2026-12-27T22:46:04.841216+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
     "Connection": "keep-alive",
     "Content-Encoding": "gzip",
-    "Content-Language": "und",
+    "Content-Language": "en-US",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Sun, 27 Dec 2026 17:40:52 GMT",
+    "Date": "Sun, 27 Dec 2026 21:46:04 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Mfundo",
+    "X-Authenticated-Client": "Woodson",
     "X-Cache-Status": "HIT",
-    "X-RequestCounter-Reset": "28",
+    "X-RequestCounter-Reset": "60",
     "x-request_counter-reset": "59",
     "x-requests-available-minute": "9"
   },
@@ -73,14 +73,14 @@
               "tla": "ARS",
               "crest": "https://crests.football-data.org/57.png"
             },
-            "playedGames": 16,
+            "playedGames": 17,
             "form": null,
             "won": 11,
-            "draw": 4,
+            "draw": 5,
             "lost": 1,
-            "points": 37,
-            "goalsFor": 28,
-            "goalsAgainst": 14,
+            "points": 38,
+            "goalsFor": 29,
+            "goalsAgainst": 15,
             "goalDifference": 14
           },
           {
@@ -304,12 +304,12 @@
             "playedGames": 17,
             "form": null,
             "won": 4,
-            "draw": 7,
-            "lost": 6,
-            "points": 19,
+            "draw": 6,
+            "lost": 7,
+            "points": 18,
             "goalsFor": 17,
-            "goalsAgainst": 21,
-            "goalDifference": -4
+            "goalsAgainst": 23,
+            "goalDifference": -6
           },
           {
             "position": 14,
@@ -371,6 +371,25 @@
           {
             "position": 17,
             "team": {
+              "id": 66,
+              "name": "Manchester United FC",
+              "shortName": "Man United",
+              "tla": "MUN",
+              "crest": "https://crests.football-data.org/66.png"
+            },
+            "playedGames": 17,
+            "form": null,
+            "won": 3,
+            "draw": 5,
+            "lost": 9,
+            "points": 14,
+            "goalsFor": 23,
+            "goalsAgainst": 35,
+            "goalDifference": -12
+          },
+          {
+            "position": 18,
+            "team": {
               "id": 63,
               "name": "Fulham FC",
               "shortName": "Fulham",
@@ -388,7 +407,26 @@
             "goalDifference": -12
           },
           {
-            "position": 18,
+            "position": 19,
+            "team": {
+              "id": 354,
+              "name": "Crystal Palace FC",
+              "shortName": "Crystal Palace",
+              "tla": "CRY",
+              "crest": "https://crests.football-data.org/354.png"
+            },
+            "playedGames": 17,
+            "form": null,
+            "won": 3,
+            "draw": 4,
+            "lost": 10,
+            "points": 13,
+            "goalsFor": 23,
+            "goalsAgainst": 39,
+            "goalDifference": -16
+          },
+          {
+            "position": 20,
             "team": {
               "id": 349,
               "name": "Ipswich Town FC",
@@ -405,44 +443,6 @@
             "goalsFor": 18,
             "goalsAgainst": 35,
             "goalDifference": -17
-          },
-          {
-            "position": 19,
-            "team": {
-              "id": 66,
-              "name": "Manchester United FC",
-              "shortName": "Man United",
-              "tla": "MUN",
-              "crest": "https://crests.football-data.org/66.png"
-            },
-            "playedGames": 17,
-            "form": null,
-            "won": 2,
-            "draw": 6,
-            "lost": 9,
-            "points": 12,
-            "goalsFor": 21,
-            "goalsAgainst": 35,
-            "goalDifference": -14
-          },
-          {
-            "position": 20,
-            "team": {
-              "id": 354,
-              "name": "Crystal Palace FC",
-              "shortName": "Crystal Palace",
-              "tla": "CRY",
-              "crest": "https://crests.football-data.org/354.png"
-            },
-            "playedGames": 16,
-            "form": null,
-            "won": 3,
-            "draw": 3,
-            "lost": 10,
-            "points": 12,
-            "goalsFor": 22,
-            "goalsAgainst": 38,
-            "goalDifference": -16
           }
         ]
       }
