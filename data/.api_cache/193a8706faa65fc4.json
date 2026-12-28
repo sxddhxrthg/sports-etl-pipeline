@@ -1,21 +1,21 @@
 {
-  "created_at": "2026-12-28T01:52:51.501008+00:00",
-  "elapsed": 3.015053,
+  "created_at": "2026-12-28T09:09:18.424174+00:00",
+  "elapsed": 0.114587,
   "encoding": "UTF-8",
-  "expires": "2026-12-28T02:52:51.500980+00:00",
+  "expires": "2026-12-28T10:09:18.424147+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
     "Connection": "keep-alive",
     "Content-Encoding": "gzip",
-    "Content-Language": "en-US",
+    "Content-Language": "und",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Mon, 28 Dec 2026 01:52:51 GMT",
+    "Date": "Mon, 28 Dec 2026 09:09:18 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "Siddharth",
-    "X-Cache-Status": "MISS",
+    "X-Authenticated-Client": "ddip",
+    "X-Cache-Status": "HIT",
     "X-RequestCounter-Reset": "60",
     "x-request_counter-reset": "59",
     "x-requests-available-minute": "8"
@@ -51,7 +51,7 @@
       "id": 2502,
       "startDate": "2026-08-21",
       "endDate": "2027-05-30",
-      "currentMatchday": 17,
+      "currentMatchday": 18,
       "winner": null
     },
     "scorers": [
