@@ -1,24 +1,23 @@
 {
-  "created_at": "2026-12-28T09:09:18.424174+00:00",
-  "elapsed": 0.114587,
+  "created_at": "2026-12-28T20:31:11.028062+00:00",
+  "elapsed": 3.873304,
   "encoding": "UTF-8",
-  "expires": "2026-12-28T10:09:18.424147+00:00",
+  "expires": "2026-12-28T21:31:11.028036+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
     "Connection": "keep-alive",
     "Content-Encoding": "gzip",
-    "Content-Language": "und",
+    "Content-Language": "en-US",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Mon, 28 Dec 2026 09:09:18 GMT",
+    "Date": "Mon, 28 Dec 2026 20:31:10 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
-    "X-Authenticated-Client": "ddip",
-    "X-Cache-Status": "HIT",
-    "X-RequestCounter-Reset": "60",
-    "x-request_counter-reset": "59",
-    "x-requests-available-minute": "8"
+    "X-Authenticated-Client": "Siddharth",
+    "X-Cache-Status": "BYPASS",
+    "X-RequestCounter-Reset": "53",
+    "x-requests-available-minute": "9"
   },
   "reason": "",
   "request": {
