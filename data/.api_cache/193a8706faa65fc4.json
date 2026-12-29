@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-29T14:21:32.812898+00:00",
-  "elapsed": 3.014974,
+  "created_at": "2026-12-29T21:58:54.082424+00:00",
+  "elapsed": 3.204194,
   "encoding": "UTF-8",
-  "expires": "2026-12-29T15:21:32.812865+00:00",
+  "expires": "2026-12-29T22:58:54.082396+00:00",
   "headers": {
     "Access-Control-Allow-Methods": "GET",
     "Access-Control-Allow-Origin": "http://localhost",
@@ -10,7 +10,7 @@
     "Content-Encoding": "gzip",
     "Content-Language": "en-US",
     "Content-Type": "application/json;charset=UTF-8",
-    "Date": "Tue, 29 Dec 2026 14:21:32 GMT",
+    "Date": "Tue, 29 Dec 2026 21:58:54 GMT",
     "Server": "nginx",
     "Transfer-Encoding": "chunked",
     "X-API-Version": "v4",
@@ -80,10 +80,41 @@
           "venue": "Etihad Stadium",
           "lastUpdated": "2022-02-10T19:48:37Z"
         },
-        "playedMatches": 17,
+        "playedMatches": 18,
         "goals": 16,
         "assists": 1,
         "penalties": 1
+      },
+      {
+        "player": {
+          "id": 7839,
+          "name": "Dominic Calvert-Lewin",
+          "firstName": "Dominic",
+          "lastName": "Calvert-Lewin",
+          "dateOfBirth": "1997-03-16",
+          "nationality": "England",
+          "section": "Offence",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2026-07-15T09:25:44Z"
+        },
+        "team": {
+          "id": 341,
+          "name": "Leeds United FC",
+          "shortName": "Leeds United",
+          "tla": "LEE",
+          "crest": "https://crests.football-data.org/341.png",
+          "address": "Elland Road Leeds LS11 0ES",
+          "website": "http://www.leedsunited.com",
+          "founded": 1904,
+          "clubColors": "White / Blue",
+          "venue": "Elland Road",
+          "lastUpdated": "2022-02-10T19:27:14Z"
+        },
+        "playedMatches": 18,
+        "goals": 10,
+        "assists": 2,
+        "penalties": 2
       },
       {
         "player": {
@@ -115,37 +146,6 @@
         "goals": 10,
         "assists": 1,
         "penalties": null
-      },
-      {
-        "player": {
-          "id": 7839,
-          "name": "Dominic Calvert-Lewin",
-          "firstName": "Dominic",
-          "lastName": "Calvert-Lewin",
-          "dateOfBirth": "1997-03-16",
-          "nationality": "England",
-          "section": "Offence",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2026-07-15T09:25:44Z"
-        },
-        "team": {
-          "id": 341,
-          "name": "Leeds United FC",
-          "shortName": "Leeds United",
-          "tla": "LEE",
-          "crest": "https://crests.football-data.org/341.png",
-          "address": "Elland Road Leeds LS11 0ES",
-          "website": "http://www.leedsunited.com",
-          "founded": 1904,
-          "clubColors": "White / Blue",
-          "venue": "Elland Road",
-          "lastUpdated": "2022-02-10T19:27:14Z"
-        },
-        "playedMatches": 17,
-        "goals": 9,
-        "assists": 2,
-        "penalties": 1
       },
       {
         "player": {
@@ -297,7 +297,7 @@
           "venue": "Goodison Park",
           "lastUpdated": "2022-02-10T19:47:42Z"
         },
-        "playedMatches": 17,
+        "playedMatches": 18,
         "goals": 7,
         "assists": 2,
         "penalties": null
@@ -483,10 +483,41 @@
           "venue": "The American Express Community Stadium",
           "lastUpdated": "2024-07-29T17:18:23Z"
         },
-        "playedMatches": 17,
+        "playedMatches": 18,
         "goals": 6,
-        "assists": 4,
+        "assists": 5,
         "penalties": 2
+      },
+      {
+        "player": {
+          "id": 264300,
+          "name": "Charalampos Kostoulas",
+          "firstName": "Charalampos",
+          "lastName": "Kostoulas",
+          "dateOfBirth": "2007-05-30",
+          "nationality": "Greece",
+          "section": "Offence",
+          "position": null,
+          "shirtNumber": null,
+          "lastUpdated": "2026-03-31T09:41:44Z"
+        },
+        "team": {
+          "id": 397,
+          "name": "Brighton & Hove Albion FC",
+          "shortName": "Brighton Hove",
+          "tla": "BHA",
+          "crest": "https://crests.football-data.org/397.png",
+          "address": "44 North Road Brighton & Hove BN1 1YR",
+          "website": "http://www.seagulls.co.uk",
+          "founded": 1898,
+          "clubColors": "Blue / White",
+          "venue": "The American Express Community Stadium",
+          "lastUpdated": "2024-07-29T17:18:23Z"
+        },
+        "playedMatches": 18,
+        "goals": 6,
+        "assists": 2,
+        "penalties": null
       },
       {
         "player": {
@@ -607,7 +638,7 @@
           "venue": "The American Express Community Stadium",
           "lastUpdated": "2024-07-29T17:18:23Z"
         },
-        "playedMatches": 12,
+        "playedMatches": 13,
         "goals": 5,
         "assists": null,
         "penalties": null
@@ -638,40 +669,9 @@
           "venue": "Etihad Stadium",
           "lastUpdated": "2022-02-10T19:48:37Z"
         },
-        "playedMatches": 16,
-        "goals": 5,
-        "assists": 2,
-        "penalties": null
-      },
-      {
-        "player": {
-          "id": 8626,
-          "name": "Bryan Mbeumo",
-          "firstName": "Bryan",
-          "lastName": "Mbeumo",
-          "dateOfBirth": "1999-08-07",
-          "nationality": "Cameroon",
-          "section": "Offence",
-          "position": null,
-          "shirtNumber": null,
-          "lastUpdated": "2026-07-15T09:25:43Z"
-        },
-        "team": {
-          "id": 66,
-          "name": "Manchester United FC",
-          "shortName": "Man United",
-          "tla": "MUN",
-          "crest": "https://crests.football-data.org/66.png",
-          "address": "Sir Matt Busby Way Manchester M16 0RA",
-          "website": "http://www.manutd.com",
-          "founded": 1878,
-          "clubColors": "Red / White",
-          "venue": "Old Trafford",
-          "lastUpdated": "2022-02-10T19:27:46Z"
-        },
         "playedMatches": 17,
         "goals": 5,
-        "assists": 1,
+        "assists": 2,
         "penalties": null
       }
     ]
